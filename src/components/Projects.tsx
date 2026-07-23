@@ -2,28 +2,28 @@ import { Database, Sparkles, Play, Check, ExternalLink } from 'lucide-react';
 
 const featureCards = [
   {
-    title: 'AI Symposium 2026 Poster',
+    title: 'SYMPOSIUM POSTER',
     type: 'Creative Banner',
     color: 'from-blue-600 to-indigo-800',
     tagline: 'Empowering Intelligent Algorithms',
-    event: 'Annual AI & Data Science Department Event',
+    event: 'MZCET THINKBIT',
     theme: 'Deep holographic cyberpunk aesthetic',
   },
   {
-    title: 'B.Tech Flutter Workshop',
-    type: 'Participant Certificate',
+    title: 'FLUTTER PROJECT',
+    type: 'MOBILE APP CREATION',
     color: 'from-teal-500 to-emerald-700',
     tagline: 'Certificate of Practical Mastery',
-    event: 'Conducted for 120+ college delegates',
+    event: 'Turn your app ideas into reality using Flutter',
     theme: 'Clean modern minimalist frame',
   },
   {
-    title: 'National Hackathon Brochure',
-    type: 'Information Booklet',
+    title: 'Question Paper Preparation Automation System',
+    type: 'Automation Platform',
     color: 'from-rose-500 to-orange-600',
-    tagline: '24 hours of pure code & craft',
-    event: 'Mount Zion National Hackathon Promotion',
-    theme: 'Dynamic tri-fold layout mockup structure',
+    tagline: 'Transforming exam preparation workflows',
+    event: 'MZCET Question Paper Generator (AUTONOMOUS)',
+    theme: 'Data-driven test assembly interface',
   },
 ];
 

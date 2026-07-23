@@ -218,7 +218,7 @@ export default function Contact({ preFilledMessage }: ContactProps) {
                       required
                       value={formData.name}
                       onChange={handleChange}
-                      placeholder="Jane Doe"
+                      placeholder="Nanmaran"
                       className="w-full bg-neutral-950 border border-neutral-800 rounded-lg p-3 text-neutral-200 focus:outline-hidden focus:ring-1 focus:ring-teal-500/30 focus:border-teal-500 font-medium"
                     />
                   </div>
@@ -232,7 +232,7 @@ export default function Contact({ preFilledMessage }: ContactProps) {
                       required
                       value={formData.email}
                       onChange={handleChange}
-                      placeholder="jane@example.com"
+                      placeholder="nanmaran9459@gmail.com"
                       className="w-full bg-neutral-950 border border-neutral-800 rounded-lg p-3 text-neutral-200 focus:outline-hidden focus:ring-1 focus:ring-teal-500/30 focus:border-teal-500 font-medium"
                     />
                   </div>
