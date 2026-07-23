@@ -4,9 +4,10 @@ import { Mail, Phone, MapPin, ArrowDown, Sparkles, Smartphone, Code, Cpu } from 
 interface HeroProps {
   onScrollToProjects: () => void;
   onScrollToContact: () => void;
+  onOpenCvModal: () => void;
 }
 
-export default function Hero({ onScrollToProjects, onScrollToContact }: HeroProps) {
+export default function Hero({ onScrollToProjects, onScrollToContact, onOpenCvModal }: HeroProps) {
   const emailAddress = 'nanmaran9459@gmail.com';
   const phoneNumber = '+918637459741';
 
@@ -76,6 +77,12 @@ export default function Hero({ onScrollToProjects, onScrollToContact }: HeroProp
                 className="px-6 py-3 text-sm font-semibold text-neutral-200 bg-neutral-900 border border-neutral-800 hover:bg-neutral-850 rounded-lg shadow-2xs transition-all duration-200 cursor-pointer"
               >
                 Get In Touch
+              </button>
+              <button
+                onClick={onOpenCvModal}
+                className="px-6 py-3 text-sm font-semibold text-neutral-200 bg-neutral-900 border border-neutral-800 hover:bg-neutral-850 rounded-lg shadow-2xs transition-all duration-200 cursor-pointer"
+              >
+                Resume Download
               </button>
             </motion.div>
 
