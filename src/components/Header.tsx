@@ -75,17 +75,10 @@ export default function Header({ onOpenCvModal }: HeaderProps) {
             onClick={() => scrollToSection('home')}
             className="flex items-center space-x-2 text-left group"
           >
-            <span className="w-9 h-9 rounded-lg bg-teal-600 text-white flex items-center justify-center font-bold text-lg shadow-sm group-hover:bg-teal-700 transition-colors">
-              N
+            <span className="header-monogram">N</span>
+            <span className="block text-sm font-bold uppercase tracking-[0.16em] text-white transition-colors group-hover:text-purple-300 sm:text-base">
+              NANMARAN N
             </span>
-            <div>
-              <span className="block text-base font-bold text-white leading-none group-hover:text-teal-400 transition-colors">
-                Nanmaran N
-              </span>
-              <span className="text-xs text-neutral-400 font-medium">
-                AI & Mobile Developer
-              </span>
-            </div>
           </button>
 
           {/* Desktop Navigation */}
@@ -118,7 +111,7 @@ export default function Header({ onOpenCvModal }: HeaderProps) {
               onClick={() => scrollToSection('contact')}
               className="px-4 py-2 text-sm font-semibold text-neutral-950 bg-white hover:bg-neutral-100 rounded-lg shadow-xs transition-colors cursor-pointer"
             >
-              Hire Me
+              GET IN TOUCH
             </button>
           </div>
 

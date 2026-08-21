@@ -10,8 +10,11 @@ import Services from './components/Services';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 import CvModal from './components/CvModal';
+import PortfolioIntro from './components/PortfolioIntro';
+import LiquidGoldBackground from './components/LiquidGoldBackground';
 
 export default function App() {
+  const [isIntroVisible, setIsIntroVisible] = useState(true);
   const [isCvModalOpen, setIsCvModalOpen] = useState(false);
   const [preFilledMessage, setPreFilledMessage] = useState('');
 
@@ -40,7 +43,11 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-neutral-950 text-neutral-100 antialiased font-sans">
+    <div className="min-h-screen text-neutral-100 antialiased font-sans">
+      <LiquidGoldBackground />
+      <div className="portfolio-ui-layer">
+      {isIntroVisible && <PortfolioIntro onComplete={() => setIsIntroVisible(false)} />}
+
       {/* Floating Header */}
       <Header onOpenCvModal={() => setIsCvModalOpen(true)} />
 
@@ -48,16 +55,17 @@ export default function App() {
       <Hero
         onScrollToProjects={() => handleScrollToSection('projects')}
         onScrollToContact={() => handleScrollToSection('contact')}
+        onOpenCvModal={() => setIsCvModalOpen(true)}
       />
 
       {/* About & Education Sections */}
       <About />
 
-      {/* Experience & Live Flutter Builder Section */}
-      <Experience />
-
       {/* Projects, QP Compiler, Web Viewports Section */}
       <Projects />
+
+      {/* Experience & Live Flutter Builder Section */}
+      <Experience />
 
       {/* Technical Skills and context explorer */}
       <Skills />
@@ -77,6 +85,7 @@ export default function App() {
           <CvModal onClose={() => setIsCvModalOpen(false)} />
         )}
       </AnimatePresence>
+      </div>
     </div>
   );
 }

@@ -17,7 +17,7 @@ export default function Services({ onPreFillContact }: ServicesProps) {
       description: 'Design and deploy natively compiled, fast cross-platform apps for Android, iOS, and Web from a single streamlined Dart codebase.',
       deliveryTime: '15 - 25 Days',
       technologies: ['Flutter', 'Dart', 'REST APIs', 'Firebase', 'State Management'],
-      basePrice: '$800+',
+      basePrice: '100 rs only',
       features: ['Natively compiled speed', 'Modern custom widget designs', 'REST endpoint JSON parsing', 'Secure local data caches', 'Play Store publishing setup'],
     },
     {
