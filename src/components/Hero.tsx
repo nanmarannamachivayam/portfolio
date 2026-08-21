@@ -49,7 +49,6 @@ export default function Hero({ onScrollToProjects, onScrollToContact, onOpenCvMo
           ASPIRING AI/ML ENGINEER <span className="mx-2 text-purple-400">/</span> FULL-STACK DEVELOPER
         </motion.p>
 
-<<<<<<< HEAD
         <motion.div
           initial={{ opacity: 0, y: 15 }}
           animate={{ opacity: 1, y: 0 }}
@@ -66,34 +65,6 @@ export default function Hero({ onScrollToProjects, onScrollToContact, onOpenCvMo
             <Mail className="h-[18px] w-[18px]" />
           </a>
         </motion.div>
-=======
-            {/* Quick Actions */}
-            <motion.div
-              initial={{ opacity: 0, y: 15 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, delay: 0.3 }}
-              className="flex flex-wrap items-center gap-4 mb-10"
-            >
-              <button
-                onClick={onScrollToProjects}
-                className="px-6 py-3 text-sm font-semibold text-white bg-teal-600 hover:bg-teal-500 rounded-lg shadow-sm hover:shadow-md transition-all duration-200 cursor-pointer"
-              >
-                Explore My Work
-              </button>
-              <button
-                onClick={onScrollToContact}
-                className="px-6 py-3 text-sm font-semibold text-neutral-200 bg-neutral-900 border border-neutral-800 hover:bg-neutral-850 rounded-lg shadow-2xs transition-all duration-200 cursor-pointer"
-              >
-                Get In Touch
-              </button>
-              <button
-                onClick={onOpenCvModal}
-                className="px-6 py-3 text-sm font-semibold text-neutral-200 bg-neutral-900 border border-neutral-800 hover:bg-neutral-850 rounded-lg shadow-2xs transition-all duration-200 cursor-pointer"
-              >
-                Resume Download
-              </button>
-            </motion.div>
->>>>>>> 594193a8153e772ba1a0e6f6ad0394bcd1d6e301
 
         <motion.a
           initial={{ opacity: 0, y: 8 }}
